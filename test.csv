@@ -1,0 +1,12 @@
+UserID,MovieID,Rating,Timestamp,MovieName,Genre
+1,2,4.0,881250949,The Godfather,Crime|Drama
+1,3,5.0,881250949,The Dark Knight,Action|Crime|Drama
+2,8,4.0,891717742,Inception,Action|Adventure|Sci-Fi
+2,10,2.0,891717742,The Godfather: Part II,Crime|Drama
+3,12,5.0,878887116,Se7en,Crime|Drama|Thriller
+3,13,3.0,878887116,Gladiator,Action|Adventure|Drama
+6,26,3.0,893871320,Avatar,Action|Adventure|Fantasy
+7,34,5.0,897369755,Star Wars: Episode VI - Return of the Jedi,Action|Adventure|Sci-Fi
+7,35,4.0,897369755,The Dark Knight,Action|Crime|Drama
+8,36,4.0,890241225,The Prestige,Drama|Mystery|Sci-Fi
+9,44,3.0,892717443,The Social Network,Biography|Drama

@@ -1,0 +1,71 @@
+UserID,MovieID,Rating,Timestamp,MovieName,Genre
+1,1,4.0,881250949,The Shawshank Redemption,Drama
+1,2,4.0,881250949,The Godfather,Crime|Drama
+1,3,5.0,881250949,The Dark Knight,Action|Crime|Drama
+1,4,4.0,881250949,Pulp Fiction,Crime|Drama
+1,5,4.0,881250949,The Lord of the Rings: The Return of the King,Action|Adventure|Drama
+2,6,5.0,891717742,Forrest Gump,Drama|Romance
+2,7,3.0,891717742,Fight Club,Drama
+2,8,4.0,891717742,Inception,Action|Adventure|Sci-Fi
+2,9,4.0,891717742,The Matrix,Action|Sci-Fi
+2,10,2.0,891717742,The Godfather: Part II,Crime|Drama
+3,11,4.0,878887116,The Silence of the Lambs,Crime|Drama|Thriller
+3,12,5.0,878887116,Se7en,Crime|Drama|Thriller
+3,13,3.0,878887116,Gladiator,Action|Adventure|Drama
+3,14,4.0,878887116,The Prestige,Drama|Mystery|Sci-Fi
+3,15,3.0,878887116,The Pianist,Biography|Drama|Music
+4,16,2.0,887736532,The Dark Knight Rises,Action|Drama|Thriller
+4,17,5.0,887736532,The Godfather,Crime|Drama
+4,18,4.0,887736532,The Wolf of Wall Street,Comedy|Crime|Drama
+4,19,4.0,887736532,Interstellar,Adventure|Drama|Sci-Fi
+4,20,3.0,887736532,The Departed,Crime|Drama|Thriller
+5,21,3.0,895248437,The Avengers,Action|Adventure|Sci-Fi
+5,22,4.0,895248437,Guardians of the Galaxy,Action|Adventure|Comedy
+5,23,5.0,895248437,Iron Man,Action|Adventure|Sci-Fi
+5,24,4.0,895248437,Captain America: The Winter Soldier,Action|Adventure|Sci-Fi
+5,25,4.0,895248437,Thor,Action|Adventure|Fantasy
+6,26,3.0,893871320,Avatar,Action|Adventure|Fantasy
+6,27,5.0,893871320,The Hobbit: An Unexpected Journey,Adventure|Fantasy
+6,28,4.0,893871320,The Lion King,Animation|Adventure|Drama
+6,29,4.0,893871320,Titanic,Drama|Romance
+6,30,3.0,893871320,Star Wars: Episode IV - A New Hope,Action|Adventure|Sci-Fi
+7,31,4.0,897369755,The Lord of the Rings: The Fellowship of the Ring,Action|Adventure|Drama
+7,32,5.0,897369755,The Matrix Reloaded,Action|Sci-Fi
+7,33,3.0,897369755,Star Wars: Episode V - The Empire Strikes Back,Action|Adventure|Sci-Fi
+7,34,5.0,897369755,Star Wars: Episode VI - Return of the Jedi,Action|Adventure|Sci-Fi
+7,35,4.0,897369755,The Dark Knight,Action|Crime|Drama
+8,36,4.0,890241225,The Prestige,Drama|Mystery|Sci-Fi
+8,37,3.0,890241225,American History X,Drama
+8,38,5.0,890241225,Schindler's List,Biography|Drama|History
+8,39,4.0,890241225,Goodfellas,Crime|Drama
+8,40,4.0,890241225,Inception,Action|Adventure|Sci-Fi
+9,41,2.0,892717443,The Hangover,Comedy
+9,42,3.0,892717443,Pulp Fiction,Crime|Drama
+9,43,5.0,892717443,Forrest Gump,Drama|Romance
+9,44,3.0,892717443,The Social Network,Biography|Drama
+9,45,4.0,892717443,The Godfather: Part III,Crime|Drama
+10,46,4.0,883143233,The Revenant,Action|Adventure|Drama
+10,47,3.0,883143233,The Matrix,Action|Sci-Fi
+10,48,4.0,883143233,Fight Club,Drama
+10,49,4.0,883143233,The Dark Knight,Action|Crime|Drama
+10,50,5.0,883143233,Inception,Action|Adventure|Sci-Fi
+1,51,4.0,891250950,Master,Action|Thriller
+2,52,5.0,891250951,RRR,Action|Drama
+3,53,4.0,891250952,Arjun Reddy,Romance|Drama
+4,54,4.0,891250953,Kantara,Thriller|Drama
+5,55,5.0,891250954,KGF: Chapter 1,Action|Drama
+6,56,4.0,891250955,Drishyam,Thriller|Crime
+7,57,5.0,891250956,Premam,Romance|Drama
+8,58,3.0,891250957,Baahubali: The Beginning,Action|Adventure
+9,59,4.0,891250958,Drishyam,Thriller|Crime
+10,60,4.0,891250959,Premam,Romance|Drama
+1,61,5.0,891250960,Kabali,Action|Drama
+2,62,4.0,891250961,RRR,Action|Drama
+3,63,5.0,891250962,Drishyam,Thriller|Crime
+4,64,4.0,891250963,Master,Action|Thriller
+5,65,4.0,891250964,KGF: Chapter 1,Action|Drama
+6,66,5.0,891250965,Kantara,Thriller|Drama
+7,67,3.0,891250966,Premam,Romance|Drama
+8,68,5.0,891250967,Arjun Reddy,Romance|Drama
+9,69,4.0,891250968,Baahubali: The Beginning,Action|Adventure
+10,70,5.0,891250969,Drishyam,Thriller|Crime

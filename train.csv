@@ -1,0 +1,40 @@
+UserID,MovieID,Rating,Timestamp,MovieName,Genre
+1,1,4.0,881250949,The Shawshank Redemption,Drama
+1,4,4.0,881250949,Pulp Fiction,Crime|Drama
+1,5,4.0,881250949,The Lord of the Rings: The Return of the King,Action|Adventure|Drama
+2,6,5.0,891717742,Forrest Gump,Drama|Romance
+2,7,3.0,891717742,Fight Club,Drama
+2,9,4.0,891717742,The Matrix,Action|Sci-Fi
+3,11,4.0,878887116,The Silence of the Lambs,Crime|Drama|Thriller
+3,14,4.0,878887116,The Prestige,Drama|Mystery|Sci-Fi
+3,15,3.0,878887116,The Pianist,Biography|Drama|Music
+4,16,2.0,887736532,The Dark Knight Rises,Action|Drama|Thriller
+4,17,5.0,887736532,The Godfather,Crime|Drama
+4,18,4.0,887736532,The Wolf of Wall Street,Comedy|Crime|Drama
+4,19,4.0,887736532,Interstellar,Adventure|Drama|Sci-Fi
+4,20,3.0,887736532,The Departed,Crime|Drama|Thriller
+5,21,3.0,895248437,The Avengers,Action|Adventure|Sci-Fi
+5,22,4.0,895248437,Guardians of the Galaxy,Action|Adventure|Comedy
+5,23,5.0,895248437,Iron Man,Action|Adventure|Sci-Fi
+5,24,4.0,895248437,Captain America: The Winter Soldier,Action|Adventure|Sci-Fi
+5,25,4.0,895248437,Thor,Action|Adventure|Fantasy
+6,27,5.0,893871320,The Hobbit: An Unexpected Journey,Adventure|Fantasy
+6,28,4.0,893871320,The Lion King,Animation|Adventure|Drama
+6,29,4.0,893871320,Titanic,Drama|Romance
+6,30,3.0,893871320,Star Wars: Episode IV - A New Hope,Action|Adventure|Sci-Fi
+7,31,4.0,897369755,The Lord of the Rings: The Fellowship of the Ring,Action|Adventure|Drama
+7,32,5.0,897369755,The Matrix Reloaded,Action|Sci-Fi
+7,33,3.0,897369755,Star Wars: Episode V - The Empire Strikes Back,Action|Adventure|Sci-Fi
+8,37,3.0,890241225,American History X,Drama
+8,38,5.0,890241225,Schindler's List,Biography|Drama|History
+8,39,4.0,890241225,Goodfellas,Crime|Drama
+8,40,4.0,890241225,Inception,Action|Adventure|Sci-Fi
+9,41,2.0,892717443,The Hangover,Comedy
+9,42,3.0,892717443,Pulp Fiction,Crime|Drama
+9,43,5.0,892717443,Forrest Gump,Drama|Romance
+9,45,4.0,892717443,The Godfather: Part III,Crime|Drama
+10,46,4.0,883143233,The Revenant,Action|Adventure|Drama
+10,47,3.0,883143233,The Matrix,Action|Sci-Fi
+10,48,4.0,883143233,Fight Club,Drama
+10,49,4.0,883143233,The Dark Knight,Action|Crime|Drama
+10,50,5.0,883143233,Inception,Action|Adventure|Sci-Fi
